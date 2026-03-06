@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#project">PROJECT</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="hero">
+    <h1>Hi, I'm <span id="typing"></span></h1>
+    <p>I am a 2nd year Computer Science student at NEMSU-LC.</p>
+    <a href="#project"><button class="btn">View Projects</button></a>
+</section>
+
+<!-- ================= MODAL for project images ================= -->
+<div id="project-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    
+    <!-- Image element -->
+    <img id="modal-img" src="" alt="Project Image" style="display:none;">
+    
+    <!-- Local video element -->
+    <video id="modal-video" controls style="display:none;"></video>
+
+    <!-- YouTube video -->
+    <iframe id="modal-yt"
+      width="800"
+      height="450"
+      frameborder="0"
+      allowfullscreen
+      style="display:none;">
+    </iframe>
+    
+    <div class="controls">
+      <button id="prev">&lt;</button>
+      <button id="next">&gt;</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PROJECT ================= -->
+<section id="project">
+  <h2>My Projects</h2>
+
+  <div class="projects-grid">
+    <!-- Project  1 -->
+    <div class="card" data-images="robot1.jpg,robot2.jpg,robot3.jpg">
+      <img src="robot1.jpg" alt="Project One">
+      <h3>4WD ROBOTIC MECHANICAL ARM</h3>
+        <small>We’re working as a team to assemble the 4WD chassis and program the mechanical arm’s servo joints using an Arduino, 
+        taking our project from raw components to a functional Bluetooth-controlled robot.
+        </small>
+        <br>
+      <button class="btn view-btn">View</button>
+    </div>
+
+    <!-- Project  2 -->
+    <div class="card" data-images="diorama.jpg">
+      <img src="diorama.jpg" alt="Project Two">
+      <h3>Diorama</h3>
+      <p>This project is a detailed diorama we built, 
+        where we crafted an entire miniature city from scratch including all kinds of houses, buildings, and even special features that make it feel real and meaningful.</p>
+      <button class="btn view-btn">View</button>
+    </div>
+
+    <!-- Project  3 -->
+    <div class="card" data-images="scrapbook.jpg">
+      <img src="scrapbook.jpg" alt="Project Three">
+      <h3>Scrapbook</h3>
+      <p>This is a heartfelt, handmade scrapbook page, part of a deeply personal project that centers on self discovery, my perspective on religion, 
+        and the core beliefs that shape who I am as a person</p>
+      <button class="btn view-btn">View</button>
+    </div>
+
+ <!-- Project 4 -->
+<div class="card" data-media="agriva.jpg,https://youtube.com/embed/IhC0h352x88">
+  <img src="agriva.jpg" alt="Project Four">
+  <h3>Agriva</h3>
+  <p>
+    This project solves big problems in our society, like too much farm waste that hurts the environment 
+    and makes it hard for farmers to earn money. Our solution is AGRIVA
+  </p>
+  <button class="btn view-btn">View</button>
+</div>
+
+    <!-- Project  5 -->
+    <div class="card" data-images="multimed.jpg">
+      <img src="multimed.jpg" alt="Project Five">
+      <h3>Multimedia</h3>
+      <p>This is a project where our instructor tasked us to create or design an Anime character for our work. 
+        We chose Ichigo Kurazaki from the popular anime Bleach as the subject for this design, 
+        drawing inspiration from his strong and iconic presence</p>
+      <button class="btn view-btn">View</button>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+        <!-- Card 1: Profile -->
+        <div class="about-card">
+            <img src="mc.jpg" alt="Profile Picture">
+            <p>A passionate and friendly individual who believes in continuous growth and self-improvement. 
+                As a Roman Catholic, my faith guides me to stay humble, grateful, and strong through every challenge. 
+                I enjoy learning new things and improving myself little by little each day.
+                Outside of academics, I love singing and dancing because they allow me to express myself and bring joy to others. 
+                I strive to stay positive, kind, and true to who I am while working toward my goals.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <i class="fab fa-facebook-f"></i>
+            <h3>Facebook</h3>
+            <p>Merry Cris Segisa
+</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>segisamerrycris@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <h3>Cellphone #</h3>
+            <p>09319349589</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fab fa-instagram"></i>
+            <h3>Instagram</h3>
+            <p>@sirc_chaaaaa</p>
+        </div>
+
+    </div>
+</section>
+<footer>
+    _______ Merry Cris Segisa _______
+</footer>
+
+<!-- JS File -->
+<script src="script.js"></script>
+
+</body>
+</html>
